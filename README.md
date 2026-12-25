@@ -1,3 +1,22 @@
+# ALUMNI KTD — University Alumni & Event Management Platform
+
+> **Live Production:** [https://alumni.ktd.edu.vn](https://alumni.ktd.edu.vn)  
+> **Role:** Architect & Full-Stack Engineer (`React 19`, `TypeScript`, `Node.js 22`, `Express`, `PostgreSQL 17`, `Docker`, `GitHub Actions CI/CD`)
+
+## English Overview
+
+Production full-stack platform connecting a university alumni network, executive committee, corporate partners, and event operations. Built with end-to-end security hardening, payment QR automation, digital ticketing, and automated reporting.
+
+### Key Highlights
+- **Frontend:** `React 19`, `TypeScript`, `Vite 8`, `Tailwind CSS v4`, `exceljs`, `qrcode`
+- **Backend & Security:** `Node.js 22 (ESM)`, `Express 4`, `Helmet CSP`, `express-rate-limit`, `HttpOnly` SHA-256 hashed DB sessions, `crypto.scrypt` + `timingSafeEqual`
+- **Authentication:** Email/password + **Google Identity Services** (RS256 JWT verified via JWKS)
+- **Database:** `PostgreSQL 17` (`pg` pool with idempotent schema initialization on boot)
+- **Business Features:** Event registration, uniform ordering, dynamic personalized VietQR payments, QR e-tickets, and 3-sheet Excel exports
+- **DevOps:** Docker Compose + GitHub Actions CI/CD verification & VPS deploy workflow
+
+---
+
 # ALUMNI KTD — Cổng thông tin Mạng lưới Cựu sinh viên Đại học Kiến trúc Đà Nẵng (DAU)
 
 Hệ thống kết nối Mạng lưới Cựu sinh viên, Ban Điều hành, Cộng đồng Doanh nghiệp và Quản lý Sự kiện (hỗ trợ đặt áo đồng phục, VietQR động cá nhân hóa, vé điện tử QR và xuất báo cáo Excel 3 sheet).
